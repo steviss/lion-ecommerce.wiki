@@ -14,14 +14,14 @@ graph TD;
     A -->|Authentication| E[Firebase Auth];
     A -->|Hosting & Deployment| F[AWS Amplify];
 
-    subgraph Data_Storage
-        B[Sanity.io CMS]
-        C[PostgreSQL AWS Aurora]
+    subgraph Data Storage
+        B
+        C
     end
 
-    subgraph Cloud_Infrastructure
-        F[AWS Amplify Hosting & Deployment]
-    end
+    subgraph Cloud Infrastructure
+        F
+    end 
 ```
 
 ## 3. Fullstack Next.js Application
