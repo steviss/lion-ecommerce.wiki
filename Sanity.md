@@ -1,0 +1,4 @@
+You can find out everything regarding Sanity schema and how to create one in this tutorial: https://www.sanity.io/learn/course/day-one-with-sanity-studio/prerequisites
+
+You can launch the studio locally, after that it will ask for login > google provider > your account.
+
