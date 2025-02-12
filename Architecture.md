@@ -8,7 +8,7 @@ The following **Mermaid** diagram represents the overall architecture:
 
 ```mermaid
 graph TD;
-    A[NextJS (Frontend & API Routes)] -->|Fetches Content| B[Sanity.io (Headless CMS)];
+    A[NextJS (Frontend API Routes)] -->|Fetches Content| B[Sanity.io (Headless CMS)];
     A -->|Handles Sales, Users, Pricing| C[PostgreSQL (AWS Aurora)];
     A -->|ORM for DB Operations| D[Prisma];
     A -->|Authentication| E[Firebase Auth];
