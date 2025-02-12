@@ -14,12 +14,12 @@ graph TD;
     A -->|Authentication| E[Firebase Auth];
     A -->|Hosting & Deployment| F[AWS Amplify];
 
-    subgraph Data Storage
+    subgraph "Data Storage"
         B
         C
     end
 
-    subgraph Cloud Infrastructure
+    subgraph "Cloud Infrastructure"
         F
     end
 ```
