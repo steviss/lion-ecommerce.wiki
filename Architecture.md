@@ -8,19 +8,19 @@ The following **Mermaid** diagram represents the overall architecture:
 
 ```mermaid
 graph TD;
-    A[NextJS (Frontend API Routes)] -->|Fetches Content| B[Sanity.io (Headless CMS)];
+    A[Next.js (Frontend & API Routes)] -->|Fetches Content| B[Sanity.io (Headless CMS)];
     A -->|Handles Sales, Users, Pricing| C[PostgreSQL (AWS Aurora)];
     A -->|ORM for DB Operations| D[Prisma];
     A -->|Authentication| E[Firebase Auth];
     A -->|Hosting & Deployment| F[AWS Amplify];
 
     subgraph "Data Storage"
-        B
-        C
+        B[Sanity.io (CMS)]
+        C[PostgreSQL (AWS Aurora)]
     end
 
     subgraph "Cloud Infrastructure"
-        F
+        F[AWS Amplify (Hosting & Deployment)]
     end
 ```
 
