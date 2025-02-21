@@ -1,0 +1,1 @@
+https://www.wisp.blog/blog/nextjs-15-api-get-and-post-request-examples
